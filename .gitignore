@@ -1,0 +1,6 @@
+# Yaratilgan audio fayllar (katta hajmli, repoga qo'shilmaydi)
+audio/
+
+# Python
+__pycache__/
+*.py[cod]
