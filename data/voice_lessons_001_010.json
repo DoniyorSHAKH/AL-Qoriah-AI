@@ -1,0 +1,2417 @@
+{
+  "schemaVersion": "1.0",
+  "questionRange": {
+    "start": 1,
+    "end": 10
+  },
+  "source": {
+    "questions": "questions_001_040_verified.json",
+    "officialPdf": "(1,2종) 학과시험 문제은행[English]_(2026.3.9.시행)v2.pdf",
+    "verifiedPdfPages": [
+      1,
+      2,
+      3
+    ]
+  },
+  "ttsSettings": {
+    "english": {
+      "language": "en-US",
+      "recommendedRate": 0.88,
+      "voiceStyle": "clear, warm, serious teacher"
+    },
+    "uzbek": {
+      "language": "uz-UZ",
+      "recommendedRate": 0.93,
+      "voiceStyle": "natural Uzbek, conversational, warm teacher"
+    },
+    "backgroundMusic": false,
+    "soundEffects": false,
+    "normalizeLoudness": true
+  },
+  "audioGeneration": {
+    "status": "blocked",
+    "reason": "No compatible uz-UZ/en-US TTS synthesis capability is available in this environment.",
+    "filesGenerated": []
+  },
+  "questions": [
+    {
+      "questionNumber": 1,
+      "reviewStatus": "verified",
+      "selectionCount": 1,
+      "correctOptionIds": [
+        "2"
+      ],
+      "answerSource": {
+        "page": 1,
+        "valueShownInSource": "2"
+      },
+      "translationNotes": [],
+      "segments": [
+        {
+          "language": "uz-UZ",
+          "displayText": "Assalomu alaykum!",
+          "spokenText": "Assalomu alaykum!",
+          "pauseAfterMs": 650,
+          "segmentType": "intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bugun siz bilan Koreya haydovchilik guvohnomasini olish uchun topshiriladigan nazariy imtihonning dastlabki o‘nta savolini sodda va tushunarli tarzda tahlil qilamiz.",
+          "spokenText": "Bugun siz bilan Koreya haydovchilik guvohnomasini olish uchun topshiriladigan nazariy imtihonning dastlabki o‘nta savolini sodda va tushunarli tarzda tahlil qilamiz.",
+          "pauseAfterMs": 900,
+          "segmentType": "intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Har bir savolni avval ingliz tilida, keyin o‘zbek tilida ko‘rib chiqamiz. Javob variantlarini o‘qib, to‘g‘ri javobni tushuntiramiz va eslab qolish uchun qisqa qoida tuzamiz.",
+          "spokenText": "Har bir savolni avval ingliz tilida, keyin o‘zbek tilida ko‘rib chiqamiz. Javob variantlarini o‘qib, to‘g‘ri javobni tushuntiramiz va eslab qolish uchun qisqa qoida tuzamiz.",
+          "pauseAfterMs": 900,
+          "segmentType": "intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Boshladik.",
+          "spokenText": "Boshladik.",
+          "pauseAfterMs": 1100,
+          "segmentType": "intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Birinchi savol.",
+          "spokenText": "Birinchi savol.",
+          "pauseAfterMs": 500,
+          "segmentType": "question_number"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ingliz tilida:",
+          "spokenText": "Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Which of the following procedures is correct when applying for a mobile driver’s license?",
+          "spokenText": "Which of the following procedures is correct when applying for a mobile driver’s license?",
+          "pauseAfterMs": 750,
+          "segmentType": "question_prompt"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tiliga tarjimasi:",
+          "spokenText": "O‘zbek tiliga tarjimasi:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Mobil haydovchilik guvohnomasini olish uchun ariza berishda quyidagi tartiblardan qaysi biri to‘g‘ri?",
+          "spokenText": "Mobil haydovchilik guvohnomasini olish uchun ariza berishda quyidagi tartiblardan qaysi biri to‘g‘ri?",
+          "pauseAfterMs": 850,
+          "segmentType": "question_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savol mobil haydovchilik guvohnomasiga ariza berish tartibini so‘raydi. Variantlarda ilova, smartfon, shaxsni tasdiqlash va ariza topshirish joyi haqidagi fikrlar bor. Javobni tanlashda aynan rasmiy tartibni ifodalagan variantga e’tibor bering.",
+          "spokenText": "Bu savol mobil haydovchilik guvohnomasiga ariza berish tartibini so‘raydi. Variantlarda ilova, smartfon, shaxsni tasdiqlash va ariza topshirish joyi haqidagi fikrlar bor. Javobni tanlashda aynan rasmiy tartibni ifodalagan variantga e’tibor bering.",
+          "pauseAfterMs": 950,
+          "segmentType": "question_focus"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "spokenText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "pauseAfterMs": 700,
+          "segmentType": "options_intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Birinchi variant. Ingliz tilida:",
+          "spokenText": "Birinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Applications can be made using any app.",
+          "spokenText": "Applications can be made using any app.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Istalgan ilova orqali ariza berish mumkin.",
+          "spokenText": "Istalgan ilova orqali ariza berish mumkin.",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ikkinchi variant. Ingliz tilida:",
+          "spokenText": "Ikkinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Applications must be made using a smartphone under the applicant’s name with identity verification.",
+          "spokenText": "Applications must be made using a smartphone under the applicant’s name with identity verification.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ariza shaxs tasdiqlangandan so‘ng arizachining nomiga rasmiylashtirilgan smartfon orqali berilishi kerak.",
+          "spokenText": "Ariza shaxs tasdiqlangandan so‘ng arizachining nomiga rasmiylashtirilgan smartfon orqali berilishi kerak.",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Uchinchi variant. Ingliz tilida:",
+          "spokenText": "Uchinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Applications can only be made at the traffic civil service office of a police station.",
+          "spokenText": "Applications can only be made at the traffic civil service office of a police station.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Arizani faqat politsiya bo‘limining yo‘l harakati bo‘yicha fuqarolarga xizmat ko‘rsatish bo‘limida berish mumkin.",
+          "spokenText": "Arizani faqat politsiya bo‘limining yo‘l harakati bo‘yicha fuqarolarga xizmat ko‘rsatish bo‘limida berish mumkin.",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘rtinchi variant. Ingliz tilida:",
+          "spokenText": "To‘rtinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A mobile driver’s license cannot be issued at a driver’s license test center.",
+          "spokenText": "A mobile driver’s license cannot be issued at a driver’s license test center.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Haydovchilik guvohnomasi imtihon markazida mobil haydovchilik guvohnomasi berilmaydi.",
+          "spokenText": "Haydovchilik guvohnomasi imtihon markazida mobil haydovchilik guvohnomasi berilmaydi.",
+          "pauseAfterMs": 1300,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolning to‘g‘ri javobi — ikkinchi variant.",
+          "spokenText": "Bu savolning to‘g‘ri javobi — ikkinchi variant.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_reveal"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "spokenText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "answer_repeat_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Applications must be made using a smartphone under the applicant’s name with identity verification.",
+          "spokenText": "Applications must be made using a smartphone under the applicant’s name with identity verification.",
+          "pauseAfterMs": 700,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ariza shaxs tasdiqlangandan so‘ng arizachining nomiga rasmiylashtirilgan smartfon orqali berilishi kerak.",
+          "spokenText": "Ariza shaxs tasdiqlangandan so‘ng arizachining nomiga rasmiylashtirilgan smartfon orqali berilishi kerak.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Rasmiy javob kalitiga ko‘ra, ikkinchi variant to‘g‘ri. Unda ikki asosiy belgi birga kelgan: smartfon arizachining nomida bo‘lishi va shaxs tasdiqlanishi kerak. Birinchi variantdagi “istalgan ilova”, uchinchi variantdagi “faqat politsiya bo‘limida” va to‘rtinchi variantdagi “imtihon markazida berilmaydi” degan jumlalar rasmiy javob sifatida belgilanmagan. Imtihonda ikkinchi variantdagi ikki shartni bir juftlik sifatida taning.",
+          "spokenText": "Rasmiy javob kalitiga ko‘ra, ikkinchi variant to‘g‘ri. Unda ikki asosiy belgi birga kelgan: smartfon arizachining nomida bo‘lishi va shaxs tasdiqlanishi kerak. Birinchi variantdagi “istalgan ilova”, uchinchi variantdagi “faqat politsiya bo‘limida” va to‘rtinchi variantdagi “imtihon markazida berilmaydi” degan jumlalar rasmiy javob sifatida belgilanmagan. Imtihonda ikkinchi variantdagi ikki shartni bir juftlik sifatida taning.",
+          "pauseAfterMs": 1000,
+          "segmentType": "explanation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Eslab qoling: o‘z nomidagi smartfon va shaxsni tasdiqlash — ikkinchi variant.",
+          "spokenText": "Eslab qoling: o‘z nomidagi smartfon va shaxsni tasdiqlash — ikkinchi variant.",
+          "pauseAfterMs": 1200,
+          "segmentType": "memory_key"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Endi ikkinchi savolga o‘tamiz.",
+          "spokenText": "Endi ikkinchi savolga o‘tamiz.",
+          "pauseAfterMs": 1800,
+          "segmentType": "transition"
+        }
+      ]
+    },
+    {
+      "questionNumber": 2,
+      "reviewStatus": "verified",
+      "selectionCount": 1,
+      "correctOptionIds": [
+        "2"
+      ],
+      "answerSource": {
+        "page": 1,
+        "valueShownInSource": "2"
+      },
+      "translationNotes": [],
+      "segments": [
+        {
+          "language": "uz-UZ",
+          "displayText": "Ikkinchi savol.",
+          "spokenText": "Ikkinchi savol.",
+          "pauseAfterMs": 500,
+          "segmentType": "question_number"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ingliz tilida:",
+          "spokenText": "Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "According to the Road Traffic Act, which of the following is NOT true about driver's license issuance?",
+          "spokenText": "According to the Road Traffic Act, which of the following is NOT true about driver's license issuance?",
+          "pauseAfterMs": 750,
+          "segmentType": "question_prompt"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tiliga tarjimasi:",
+          "spokenText": "O‘zbek tiliga tarjimasi:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Yo‘l harakati to‘g‘risidagi qonunga ko‘ra, haydovchilik guvohnomasini berish haqidagi quyidagi fikrlardan qaysi biri NOTO‘G‘RI?",
+          "spokenText": "Yo‘l harakati to‘g‘risidagi qonunga ko‘ra, haydovchilik guvohnomasini berish haqidagi quyidagi fikrlardan qaysi biri NOTO‘G‘RI?",
+          "pauseAfterMs": 850,
+          "segmentType": "question_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savol haydovchilik guvohnomasini berish haqidagi fikrlarni tekshiradi. Muhim so‘z — “NOT”, ya’ni noto‘g‘ri fikrni topish kerak. To‘g‘ri gapni emas, rasmiy ma’lumotga mos kelmaydigan gapni belgilang.",
+          "spokenText": "Bu savol haydovchilik guvohnomasini berish haqidagi fikrlarni tekshiradi. Muhim so‘z — “NOT”, ya’ni noto‘g‘ri fikrni topish kerak. To‘g‘ri gapni emas, rasmiy ma’lumotga mos kelmaydigan gapni belgilang.",
+          "pauseAfterMs": 950,
+          "segmentType": "question_focus"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "spokenText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "pauseAfterMs": 700,
+          "segmentType": "options_intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Birinchi variant. Ingliz tilida:",
+          "spokenText": "Birinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A driver’s license must be issued within 30 days of passing the driver's license test.",
+          "spokenText": "A driver’s license must be issued within thirty days of passing the driver's license test.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Haydovchilik guvohnomasi haydovchilik imtihonidan o‘tilgan kundan boshlab 30 kun ichida berilishi kerak.",
+          "spokenText": "Haydovchilik guvohnomasi haydovchilik imtihonidan o‘tilgan kundan boshlab o‘ttiz kun ichida berilishi kerak.",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ikkinchi variant. Ingliz tilida:",
+          "spokenText": "Ikkinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A driver’s license cannot be issued in English.",
+          "spokenText": "A driver’s license cannot be issued in English.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Haydovchilik guvohnomasini ingliz tilida berish mumkin emas.",
+          "spokenText": "Haydovchilik guvohnomasini ingliz tilida berish mumkin emas.",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Uchinchi variant. Ingliz tilida:",
+          "spokenText": "Uchinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A mobile driver’s license can be issued.",
+          "spokenText": "A mobile driver’s license can be issued.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Mobil haydovchilik guvohnomasini berish mumkin.",
+          "spokenText": "Mobil haydovchilik guvohnomasini berish mumkin.",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘rtinchi variant. Ingliz tilida:",
+          "spokenText": "To‘rtinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A lost driver’s license can be reissued.",
+          "spokenText": "A lost driver’s license can be reissued.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Yo‘qolgan haydovchilik guvohnomasini qayta berish mumkin.",
+          "spokenText": "Yo‘qolgan haydovchilik guvohnomasini qayta berish mumkin.",
+          "pauseAfterMs": 1300,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolning to‘g‘ri javobi — ikkinchi variant.",
+          "spokenText": "Bu savolning to‘g‘ri javobi — ikkinchi variant.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_reveal"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "spokenText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "answer_repeat_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A driver’s license cannot be issued in English.",
+          "spokenText": "A driver’s license cannot be issued in English.",
+          "pauseAfterMs": 700,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Haydovchilik guvohnomasini ingliz tilida berish mumkin emas.",
+          "spokenText": "Haydovchilik guvohnomasini ingliz tilida berish mumkin emas.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Rasmiy javob kalitiga ko‘ra, ikkinchi variant noto‘g‘ri fikr va shu sabab javob hisoblanadi. Bu variant haydovchilik guvohnomasini ingliz tilida berish mumkin emasligini aytadi. Savolda “NOT” borligi uchun aynan noto‘g‘ri bayonotni tanlash kerak. Birinchi, uchinchi va to‘rtinchi variantlar bu savolning javobi emas.",
+          "spokenText": "Rasmiy javob kalitiga ko‘ra, ikkinchi variant noto‘g‘ri fikr va shu sabab javob hisoblanadi. Bu variant haydovchilik guvohnomasini ingliz tilida berish mumkin emasligini aytadi. Savolda “NOT” borligi uchun aynan noto‘g‘ri bayonotni tanlash kerak. Birinchi, uchinchi va to‘rtinchi variantlar bu savolning javobi emas.",
+          "pauseAfterMs": 1000,
+          "segmentType": "explanation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Eslab qoling: “NOT” savolida ingliz tilida berib bo‘lmaydi degan fikr — ikkinchi variant.",
+          "spokenText": "Eslab qoling: “NOT” savolida ingliz tilida berib bo‘lmaydi degan fikr — ikkinchi variant.",
+          "pauseAfterMs": 1200,
+          "segmentType": "memory_key"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Endi uchinchi savolga o‘tamiz.",
+          "spokenText": "Endi uchinchi savolga o‘tamiz.",
+          "pauseAfterMs": 1800,
+          "segmentType": "transition"
+        }
+      ]
+    },
+    {
+      "questionNumber": 3,
+      "reviewStatus": "verified",
+      "selectionCount": 1,
+      "correctOptionIds": [
+        "1"
+      ],
+      "answerSource": {
+        "page": 1,
+        "valueShownInSource": "1"
+      },
+      "translationNotes": [],
+      "segments": [
+        {
+          "language": "uz-UZ",
+          "displayText": "Uchinchi savol.",
+          "spokenText": "Uchinchi savol.",
+          "pauseAfterMs": 500,
+          "segmentType": "question_number"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ingliz tilida:",
+          "spokenText": "Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "What is the validity period for an international driver's license issued by the commissioner of the City/Do (Province) police agency from the date of issuance?",
+          "spokenText": "What is the validity period for an international driver's license issued by the commissioner of the City or Do Province police agency from the date of issuance?",
+          "pauseAfterMs": 750,
+          "segmentType": "question_prompt"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tiliga tarjimasi:",
+          "spokenText": "O‘zbek tiliga tarjimasi:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Shahar yoki provinsiya politsiya boshqarmasi boshlig‘i bergan xalqaro haydovchilik guvohnomasi berilgan kundan boshlab qancha muddat amal qiladi?",
+          "spokenText": "Shahar yoki provinsiya politsiya boshqarmasi boshlig‘i bergan xalqaro haydovchilik guvohnomasi berilgan kundan boshlab qancha muddat amal qiladi?",
+          "pauseAfterMs": 850,
+          "segmentType": "question_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savol xalqaro haydovchilik guvohnomasining amal qilish muddatini so‘raydi. Muddat guvohnoma berilgan kundan boshlab hisoblanadi. Variantlar orasidagi asosiy farq — yillar soni.",
+          "spokenText": "Bu savol xalqaro haydovchilik guvohnomasining amal qilish muddatini so‘raydi. Muddat guvohnoma berilgan kundan boshlab hisoblanadi. Variantlar orasidagi asosiy farq — yillar soni.",
+          "pauseAfterMs": 950,
+          "segmentType": "question_focus"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "spokenText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "pauseAfterMs": 700,
+          "segmentType": "options_intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Birinchi variant. Ingliz tilida:",
+          "spokenText": "Birinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "1 year",
+          "spokenText": "one year",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "1 yil",
+          "spokenText": "bir yil",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ikkinchi variant. Ingliz tilida:",
+          "spokenText": "Ikkinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "2 years",
+          "spokenText": "two years",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "2 yil",
+          "spokenText": "ikki yil",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Uchinchi variant. Ingliz tilida:",
+          "spokenText": "Uchinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "3 years",
+          "spokenText": "three years",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "3 yil",
+          "spokenText": "uch yil",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘rtinchi variant. Ingliz tilida:",
+          "spokenText": "To‘rtinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "4 years",
+          "spokenText": "four years",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "4 yil",
+          "spokenText": "to‘rt yil",
+          "pauseAfterMs": 1300,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolning to‘g‘ri javobi — birinchi variant.",
+          "spokenText": "Bu savolning to‘g‘ri javobi — birinchi variant.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_reveal"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "spokenText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "answer_repeat_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "1 year",
+          "spokenText": "one year",
+          "pauseAfterMs": 700,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "1 yil",
+          "spokenText": "bir yil",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Rasmiy javob kalitiga ko‘ra, birinchi variant to‘g‘ri: bir yil. Savol muddatni berilgan kundan boshlab so‘raydi. Ikki, uch va to‘rt yil yozilgan variantlar chalg‘ituvchidir. Xalqaro guvohnoma deganda bir yillik muddatni eslang.",
+          "spokenText": "Rasmiy javob kalitiga ko‘ra, birinchi variant to‘g‘ri: bir yil. Savol muddatni berilgan kundan boshlab so‘raydi. Ikki, uch va to‘rt yil yozilgan variantlar chalg‘ituvchidir. Xalqaro guvohnoma deganda bir yillik muddatni eslang.",
+          "pauseAfterMs": 1000,
+          "segmentType": "explanation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Eslab qoling: xalqaro haydovchilik guvohnomasi — bir yil.",
+          "spokenText": "Eslab qoling: xalqaro haydovchilik guvohnomasi — bir yil.",
+          "pauseAfterMs": 1200,
+          "segmentType": "memory_key"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Endi to‘rtinchi savolga o‘tamiz.",
+          "spokenText": "Endi to‘rtinchi savolga o‘tamiz.",
+          "pauseAfterMs": 1800,
+          "segmentType": "transition"
+        }
+      ]
+    },
+    {
+      "questionNumber": 4,
+      "reviewStatus": "verified",
+      "selectionCount": 1,
+      "correctOptionIds": [
+        "1"
+      ],
+      "answerSource": {
+        "page": 1,
+        "valueShownInSource": "1"
+      },
+      "translationNotes": [],
+      "segments": [
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘rtinchi savol.",
+          "spokenText": "To‘rtinchi savol.",
+          "pauseAfterMs": 500,
+          "segmentType": "question_number"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ingliz tilida:",
+          "spokenText": "Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "According to the Road Traffic Act, which of the following is a prerequisite for driving an emergency passenger vehicle with prescribed seating capacity of no more than 15 persons?",
+          "spokenText": "According to the Road Traffic Act, which of the following is a prerequisite for driving an emergency passenger vehicle with prescribed seating capacity of no more than fifteen persons?",
+          "pauseAfterMs": 750,
+          "segmentType": "question_prompt"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tiliga tarjimasi:",
+          "spokenText": "O‘zbek tiliga tarjimasi:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Yo‘l harakati to‘g‘risidagi qonunga ko‘ra, belgilangan o‘rindiqlar soni 15 kishidan oshmaydigan tezkor xizmat yo‘lovchi transport vositasini boshqarish uchun quyidagilardan qaysi biri zarur shart hisoblanadi?",
+          "spokenText": "Yo‘l harakati to‘g‘risidagi qonunga ko‘ra, belgilangan o‘rindiqlar soni o‘n besh kishidan oshmaydigan tezkor xizmat yo‘lovchi transport vositasini boshqarish uchun quyidagilardan qaysi biri zarur shart hisoblanadi?",
+          "pauseAfterMs": 850,
+          "segmentType": "question_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savol 15 kishidan oshmaydigan tezkor xizmat yo‘lovchi transport vositasini boshqarish uchun zarur shartni so‘raydi. Har bir variantda guvohnoma toifasi va yo‘l harakati xavfsizligi ta’limi davomiyligi birga berilgan. Shu ikki qismdan tashkil topgan juftlikni adashtirmang.",
+          "spokenText": "Bu savol o‘n besh kishidan oshmaydigan tezkor xizmat yo‘lovchi transport vositasini boshqarish uchun zarur shartni so‘raydi. Har bir variantda guvohnoma toifasi va yo‘l harakati xavfsizligi ta’limi davomiyligi birga berilgan. Shu ikki qismdan tashkil topgan juftlikni adashtirmang.",
+          "pauseAfterMs": 950,
+          "segmentType": "question_focus"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "spokenText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "pauseAfterMs": 700,
+          "segmentType": "options_intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Birinchi variant. Ingliz tilida:",
+          "spokenText": "Birinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class I driver’s license for ordinary motor vehicles; 3 hours of traffic safety education",
+          "spokenText": "Class One driver’s license for ordinary motor vehicles; three hours of traffic safety education",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Oddiy avtotransport vositalari uchun I toifa haydovchilik guvohnomasi; 3 soatlik yo‘l harakati xavfsizligi ta’limi",
+          "spokenText": "Oddiy avtotransport vositalari uchun birinchi toifa haydovchilik guvohnomasi; uch soatlik yo‘l harakati xavfsizligi ta’limi",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ikkinchi variant. Ingliz tilida:",
+          "spokenText": "Ikkinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class I driver’s license for special motor vehicles (large towing vehicles); 2 hours of traffic safety education",
+          "spokenText": "Class One driver’s license for special motor vehicles (large towing vehicles); two hours of traffic safety education",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Maxsus avtotransport vositalari (yirik tirkama tortuvchi transport vositalari) uchun I toifa haydovchilik guvohnomasi; 2 soatlik yo‘l harakati xavfsizligi ta’limi",
+          "spokenText": "Maxsus avtotransport vositalari (yirik tirkama tortuvchi transport vositalari) uchun birinchi toifa haydovchilik guvohnomasi; ikki soatlik yo‘l harakati xavfsizligi ta’limi",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Uchinchi variant. Ingliz tilida:",
+          "spokenText": "Uchinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class I driver’s license for special motor vehicles (recovery vehicles); 2 hours of traffic safety education",
+          "spokenText": "Class One driver’s license for special motor vehicles (recovery vehicles); two hours of traffic safety education",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Maxsus avtotransport vositalari (evakuatsiya transport vositalari) uchun I toifa haydovchilik guvohnomasi; 2 soatlik yo‘l harakati xavfsizligi ta’limi",
+          "spokenText": "Maxsus avtotransport vositalari (evakuatsiya transport vositalari) uchun birinchi toifa haydovchilik guvohnomasi; ikki soatlik yo‘l harakati xavfsizligi ta’limi",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘rtinchi variant. Ingliz tilida:",
+          "spokenText": "To‘rtinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class II driver’s license for ordinary motor vehicles; 3 hours of traffic safety education",
+          "spokenText": "Class Two driver’s license for ordinary motor vehicles; three hours of traffic safety education",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Oddiy avtotransport vositalari uchun II toifa haydovchilik guvohnomasi; 3 soatlik yo‘l harakati xavfsizligi ta’limi",
+          "spokenText": "Oddiy avtotransport vositalari uchun ikkinchi toifa haydovchilik guvohnomasi; uch soatlik yo‘l harakati xavfsizligi ta’limi",
+          "pauseAfterMs": 1300,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolning to‘g‘ri javobi — birinchi variant.",
+          "spokenText": "Bu savolning to‘g‘ri javobi — birinchi variant.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_reveal"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "spokenText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "answer_repeat_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class I driver’s license for ordinary motor vehicles; 3 hours of traffic safety education",
+          "spokenText": "Class One driver’s license for ordinary motor vehicles; three hours of traffic safety education",
+          "pauseAfterMs": 700,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Oddiy avtotransport vositalari uchun I toifa haydovchilik guvohnomasi; 3 soatlik yo‘l harakati xavfsizligi ta’limi",
+          "spokenText": "Oddiy avtotransport vositalari uchun birinchi toifa haydovchilik guvohnomasi; uch soatlik yo‘l harakati xavfsizligi ta’limi",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Rasmiy javob kalitiga ko‘ra, birinchi variant to‘g‘ri. To‘liq juftlik: oddiy avtotransport vositalari uchun I toifa haydovchilik guvohnomasi va 3 soatlik yo‘l harakati xavfsizligi ta’limi. Chalg‘ituvchi variantlar guvohnoma turini maxsus transport vositasiga almashtiradi, ta’limni 2 soat qiladi yoki II toifani beradi. Javobning faqat bir qismini emas, butun juftlikni eslab qoling.",
+          "spokenText": "Rasmiy javob kalitiga ko‘ra, birinchi variant to‘g‘ri. To‘liq juftlik: oddiy avtotransport vositalari uchun birinchi toifa haydovchilik guvohnomasi va uch soatlik yo‘l harakati xavfsizligi ta’limi. Chalg‘ituvchi variantlar guvohnoma turini maxsus transport vositasiga almashtiradi, ta’limni ikki soat qiladi yoki ikkinchi toifani beradi. Javobning faqat bir qismini emas, butun juftlikni eslab qoling.",
+          "pauseAfterMs": 1000,
+          "segmentType": "explanation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Eslab qoling: I toifa oddiy transport va 3 soatlik ta’lim — birinchi variant.",
+          "spokenText": "Eslab qoling: birinchi toifa oddiy transport va uch soatlik ta’lim — birinchi variant.",
+          "pauseAfterMs": 1200,
+          "segmentType": "memory_key"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Endi beshinchi savolga o‘tamiz.",
+          "spokenText": "Endi beshinchi savolga o‘tamiz.",
+          "pauseAfterMs": 1800,
+          "segmentType": "transition"
+        }
+      ]
+    },
+    {
+      "questionNumber": 5,
+      "reviewStatus": "verified",
+      "selectionCount": 1,
+      "correctOptionIds": [
+        "2"
+      ],
+      "answerSource": {
+        "page": 2,
+        "valueShownInSource": "2"
+      },
+      "translationNotes": [],
+      "segments": [
+        {
+          "language": "uz-UZ",
+          "displayText": "Beshinchi savol.",
+          "spokenText": "Beshinchi savol.",
+          "pauseAfterMs": 500,
+          "segmentType": "question_number"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ingliz tilida:",
+          "spokenText": "Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "What is the period of validity of a learner’s permit according to the Road Traffic Act?",
+          "spokenText": "What is the period of validity of a learner’s permit according to the Road Traffic Act?",
+          "pauseAfterMs": 750,
+          "segmentType": "question_prompt"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tiliga tarjimasi:",
+          "spokenText": "O‘zbek tiliga tarjimasi:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Yo‘l harakati to‘g‘risidagi qonunga ko‘ra, o‘quv haydovchilik ruxsatnomasi qancha muddat amal qiladi?",
+          "spokenText": "Yo‘l harakati to‘g‘risidagi qonunga ko‘ra, o‘quv haydovchilik ruxsatnomasi qancha muddat amal qiladi?",
+          "pauseAfterMs": 850,
+          "segmentType": "question_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savol o‘quv haydovchilik ruxsatnomasining amal qilish muddatini so‘raydi. Hisoblash nuqtasi — ruxsatnoma berilgan kun. Variantlarda oy va yil ko‘rinishidagi turli muddatlar keltirilgan.",
+          "spokenText": "Bu savol o‘quv haydovchilik ruxsatnomasining amal qilish muddatini so‘raydi. Hisoblash nuqtasi — ruxsatnoma berilgan kun. Variantlarda oy va yil ko‘rinishidagi turli muddatlar keltirilgan.",
+          "pauseAfterMs": 950,
+          "segmentType": "question_focus"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "spokenText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "pauseAfterMs": 700,
+          "segmentType": "options_intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Birinchi variant. Ingliz tilida:",
+          "spokenText": "Birinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "6 months from the date of issuance",
+          "spokenText": "six months from the date of issuance",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Berilgan kundan boshlab 6 oy",
+          "spokenText": "Berilgan kundan boshlab olti oy",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ikkinchi variant. Ingliz tilida:",
+          "spokenText": "Ikkinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "1 year from the date of issuance",
+          "spokenText": "one year from the date of issuance",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Berilgan kundan boshlab 1 yil",
+          "spokenText": "Berilgan kundan boshlab bir yil",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Uchinchi variant. Ingliz tilida:",
+          "spokenText": "Uchinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "2 years from the date of issuance",
+          "spokenText": "two years from the date of issuance",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Berilgan kundan boshlab 2 yil",
+          "spokenText": "Berilgan kundan boshlab ikki yil",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘rtinchi variant. Ingliz tilida:",
+          "spokenText": "To‘rtinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "3 years from the date of issuance",
+          "spokenText": "three years from the date of issuance",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Berilgan kundan boshlab 3 yil",
+          "spokenText": "Berilgan kundan boshlab uch yil",
+          "pauseAfterMs": 1300,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolning to‘g‘ri javobi — ikkinchi variant.",
+          "spokenText": "Bu savolning to‘g‘ri javobi — ikkinchi variant.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_reveal"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "spokenText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "answer_repeat_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "1 year from the date of issuance",
+          "spokenText": "one year from the date of issuance",
+          "pauseAfterMs": 700,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Berilgan kundan boshlab 1 yil",
+          "spokenText": "Berilgan kundan boshlab bir yil",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Rasmiy javob kalitiga ko‘ra, ikkinchi variant to‘g‘ri: berilgan kundan boshlab 1 yil. 6 oy, 2 yil va 3 yil boshqa variantlardagi chalg‘ituvchi muddatlardir. Savolda “learner’s permit” deyilganda bir yillik muddatni taning. Boshlanish nuqtasi ham muhim: berilgan kun.",
+          "spokenText": "Rasmiy javob kalitiga ko‘ra, ikkinchi variant to‘g‘ri: berilgan kundan boshlab bir yil. olti oy, ikki yil va uch yil boshqa variantlardagi chalg‘ituvchi muddatlardir. Savolda “learner’s permit” deyilganda bir yillik muddatni taning. Boshlanish nuqtasi ham muhim: berilgan kun.",
+          "pauseAfterMs": 1000,
+          "segmentType": "explanation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Eslab qoling: o‘quv haydovchilik ruxsatnomasi — berilgan kundan boshlab bir yil.",
+          "spokenText": "Eslab qoling: o‘quv haydovchilik ruxsatnomasi — berilgan kundan boshlab bir yil.",
+          "pauseAfterMs": 1200,
+          "segmentType": "memory_key"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Endi oltinchi savolga o‘tamiz.",
+          "spokenText": "Endi oltinchi savolga o‘tamiz.",
+          "pauseAfterMs": 1800,
+          "segmentType": "transition"
+        }
+      ]
+    },
+    {
+      "questionNumber": 6,
+      "reviewStatus": "verified",
+      "selectionCount": 1,
+      "correctOptionIds": [
+        "1"
+      ],
+      "answerSource": {
+        "page": 2,
+        "valueShownInSource": "1"
+      },
+      "translationNotes": [
+        "PDFdagi ‘special conditions for allowance of driver’s license’ iborasi ingliz tilida g‘alati tuzilgan; original o‘zgartirilmagan, tarjimada mazmuni imkon qadar aniq berilgan."
+      ],
+      "segments": [
+        {
+          "language": "uz-UZ",
+          "displayText": "Oltinchi savol.",
+          "spokenText": "Oltinchi savol.",
+          "pauseAfterMs": 500,
+          "segmentType": "question_number"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ingliz tilida:",
+          "spokenText": "Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "According to the Road Traffic Act, which of the following should NOT be indicated in a driver’s license regarding the special conditions for allowance of driver’s license?",
+          "spokenText": "According to the Road Traffic Act, which of the following should NOT be indicated in a driver’s license regarding the special conditions for allowance of driver’s license?",
+          "pauseAfterMs": 750,
+          "segmentType": "question_prompt"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tiliga tarjimasi:",
+          "spokenText": "O‘zbek tiliga tarjimasi:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Yo‘l harakati to‘g‘risidagi qonunga ko‘ra, haydovchilik guvohnomasini berishning maxsus shartlari sifatida quyidagilardan qaysi birini guvohnomada ko‘rsatish NOTO‘G‘RI?",
+          "spokenText": "Yo‘l harakati to‘g‘risidagi qonunga ko‘ra, haydovchilik guvohnomasini berishning maxsus shartlari sifatida quyidagilardan qaysi birini guvohnomada ko‘rsatish NOTO‘G‘RI?",
+          "pauseAfterMs": 850,
+          "segmentType": "question_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savol haydovchilik guvohnomasidagi maxsus shartlar haqida. Muhim so‘z — “NOT”, ya’ni guvohnomada ko‘rsatilishi noto‘g‘ri bo‘lgan bandni topish kerak. Inglizcha savol tuzilishi biroz g‘alati bo‘lsa ham, rasmiy matn o‘zgartirilmagan; A, E, G va H belgilarini variantlar bilan birga kuzating.",
+          "spokenText": "Bu savol haydovchilik guvohnomasidagi maxsus shartlar haqida. Muhim so‘z — “NOT”, ya’ni guvohnomada ko‘rsatilishi noto‘g‘ri bo‘lgan bandni topish kerak. Inglizcha savol tuzilishi biroz g‘alati bo‘lsa ham, rasmiy matn o‘zgartirilmagan; A, E, G va H belgilarini variantlar bilan birga kuzating.",
+          "pauseAfterMs": 950,
+          "segmentType": "question_focus"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "spokenText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "pauseAfterMs": 700,
+          "segmentType": "options_intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Birinchi variant. Ingliz tilida:",
+          "spokenText": "Birinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A: Manual transmission",
+          "spokenText": "A. Manual transmission",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "A: Mexanik uzatmalar qutisi",
+          "spokenText": "A harfi. Mexanik uzatmalar qutisi",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ikkinchi variant. Ingliz tilida:",
+          "spokenText": "Ikkinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "E: Deaf sign and convex mirror",
+          "spokenText": "E. Deaf sign and convex mirror",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "E: Eshitishida nuqsoni bor haydovchi belgisi va qavariq ko‘zgu",
+          "spokenText": "E harfi. Eshitishida nuqsoni bor haydovchi belgisi va qavariq ko‘zgu",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Uchinchi variant. Ingliz tilida:",
+          "spokenText": "Uchinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "G: Specially produced and approved car",
+          "spokenText": "G. Specially produced and approved car",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "G: Maxsus ishlab chiqarilgan va tasdiqlangan avtomobil",
+          "spokenText": "Ge harfi. Maxsus ishlab chiqarilgan va tasdiqlangan avtomobil",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘rtinchi variant. Ingliz tilida:",
+          "spokenText": "To‘rtinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "H: Right direction indicator",
+          "spokenText": "H. Right direction indicator",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "H: O‘ng yo‘nalish ko‘rsatkichi",
+          "spokenText": "Ha harfi. O‘ng yo‘nalish ko‘rsatkichi",
+          "pauseAfterMs": 1300,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolning to‘g‘ri javobi — birinchi variant.",
+          "spokenText": "Bu savolning to‘g‘ri javobi — birinchi variant.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_reveal"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "spokenText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "answer_repeat_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A: Manual transmission",
+          "spokenText": "A. Manual transmission",
+          "pauseAfterMs": 700,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "A: Mexanik uzatmalar qutisi",
+          "spokenText": "A harfi. Mexanik uzatmalar qutisi",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Rasmiy javob kalitiga ko‘ra, birinchi variant — A: mexanik uzatmalar qutisi — javob hisoblanadi. Savolda “NOT” so‘zi bor, shuning uchun ko‘rsatilishi noto‘g‘ri bo‘lgan band tanlanadi. E, G va H bilan boshlangan qolgan variantlar rasmiy javob sifatida belgilanmagan. Inglizcha jumla g‘alati tuzilgan bo‘lsa ham, javob kaliti aniq: birinchi variant.",
+          "spokenText": "Rasmiy javob kalitiga ko‘ra, birinchi variant — A: mexanik uzatmalar qutisi — javob hisoblanadi. Savolda “NOT” so‘zi bor, shuning uchun ko‘rsatilishi noto‘g‘ri bo‘lgan band tanlanadi. E, G va H bilan boshlangan qolgan variantlar rasmiy javob sifatida belgilanmagan. Inglizcha jumla g‘alati tuzilgan bo‘lsa ham, javob kaliti aniq: birinchi variant.",
+          "pauseAfterMs": 1000,
+          "segmentType": "explanation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Eslab qoling: “NOT” uchun A harfi, mexanik uzatmalar qutisi — birinchi variant.",
+          "spokenText": "Eslab qoling: “NOT” uchun A harfi, mexanik uzatmalar qutisi — birinchi variant.",
+          "pauseAfterMs": 1200,
+          "segmentType": "memory_key"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Endi yettinchi savolga o‘tamiz.",
+          "spokenText": "Endi yettinchi savolga o‘tamiz.",
+          "pauseAfterMs": 1800,
+          "segmentType": "transition"
+        }
+      ]
+    },
+    {
+      "questionNumber": 7,
+      "reviewStatus": "verified",
+      "selectionCount": 1,
+      "correctOptionIds": [
+        "1"
+      ],
+      "answerSource": {
+        "page": 2,
+        "valueShownInSource": "1"
+      },
+      "translationNotes": [],
+      "segments": [
+        {
+          "language": "uz-UZ",
+          "displayText": "Yettinchi savol.",
+          "spokenText": "Yettinchi savol.",
+          "pauseAfterMs": 500,
+          "segmentType": "question_number"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ingliz tilida:",
+          "spokenText": "Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A vehicle with total weight of 780 kg is to be towed with an 11-seater passenger vehicle. Which of the following driver’s license(s) must the driver hold?",
+          "spokenText": "A vehicle with total weight of seven hundred and eighty kilograms is to be towed with an eleven-seater passenger vehicle. Which of the following driver’s license or licenses must the driver hold?",
+          "pauseAfterMs": 750,
+          "segmentType": "question_prompt"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tiliga tarjimasi:",
+          "spokenText": "O‘zbek tiliga tarjimasi:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Umumiy og‘irligi 780 kg bo‘lgan transport vositasi 11 o‘rinli yo‘lovchi transport vositasi yordamida tortib ketilmoqchi. Haydovchi quyidagi qaysi haydovchilik guvohnomasi yoki guvohnomalariga ega bo‘lishi kerak?",
+          "spokenText": "Umumiy og‘irligi yetti yuz sakson kilogramm bo‘lgan transport vositasi o‘n bir o‘rinli yo‘lovchi transport vositasi yordamida tortib ketilmoqchi. Haydovchi quyidagi qaysi haydovchilik guvohnomasi yoki guvohnomalariga ega bo‘lishi kerak?",
+          "pauseAfterMs": 850,
+          "segmentType": "question_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolda 780 kg og‘irlikdagi transport vositasini 11 o‘rinli yo‘lovchi transport vositasi bilan tortish holati berilgan. Variantlar oddiy transport vositasi uchun guvohnoma toifasini kichik tirkama tortuvchi yoki evakuatsiya transporti toifasi bilan juftlaydi. Savol bitta to‘liq guvohnomalar kombinatsiyasini tanlashni so‘raydi.",
+          "spokenText": "Bu savolda yetti yuz sakson kilogramm og‘irlikdagi transport vositasini o‘n bir o‘rinli yo‘lovchi transport vositasi bilan tortish holati berilgan. Variantlar oddiy transport vositasi uchun guvohnoma toifasini kichik tirkama tortuvchi yoki evakuatsiya transporti toifasi bilan juftlaydi. Savol bitta to‘liq guvohnomalar kombinatsiyasini tanlashni so‘raydi.",
+          "pauseAfterMs": 950,
+          "segmentType": "question_focus"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "spokenText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "pauseAfterMs": 700,
+          "segmentType": "options_intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Birinchi variant. Ingliz tilida:",
+          "spokenText": "Birinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class I driver’s license for ordinary motor vehicles and for small towing vehicles",
+          "spokenText": "Class One driver’s license for ordinary motor vehicles and for small towing vehicles",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Oddiy avtotransport vositalari va kichik tirkama tortuvchi transport vositalari uchun I toifa haydovchilik guvohnomalari",
+          "spokenText": "Oddiy avtotransport vositalari va kichik tirkama tortuvchi transport vositalari uchun birinchi toifa haydovchilik guvohnomalari",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ikkinchi variant. Ingliz tilida:",
+          "spokenText": "Ikkinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class II driver’s license for ordinary motor vehicles and Class I driver’s license for small towing vehicles",
+          "spokenText": "Class Two driver’s license for ordinary motor vehicles and Class One driver’s license for small towing vehicles",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Oddiy avtotransport vositalari uchun II toifa va kichik tirkama tortuvchi transport vositalari uchun I toifa haydovchilik guvohnomalari",
+          "spokenText": "Oddiy avtotransport vositalari uchun ikkinchi toifa va kichik tirkama tortuvchi transport vositalari uchun birinchi toifa haydovchilik guvohnomalari",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Uchinchi variant. Ingliz tilida:",
+          "spokenText": "Uchinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class I driver’s license for ordinary motor vehicles and for recovery vehicles",
+          "spokenText": "Class One driver’s license for ordinary motor vehicles and for recovery vehicles",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Oddiy avtotransport vositalari va evakuatsiya transport vositalari uchun I toifa haydovchilik guvohnomalari",
+          "spokenText": "Oddiy avtotransport vositalari va evakuatsiya transport vositalari uchun birinchi toifa haydovchilik guvohnomalari",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘rtinchi variant. Ingliz tilida:",
+          "spokenText": "To‘rtinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class II driver’s license for ordinary motor vehicles and Class I driver’s license for recovery vehicles",
+          "spokenText": "Class Two driver’s license for ordinary motor vehicles and Class One driver’s license for recovery vehicles",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Oddiy avtotransport vositalari uchun II toifa va evakuatsiya transport vositalari uchun I toifa haydovchilik guvohnomalari",
+          "spokenText": "Oddiy avtotransport vositalari uchun ikkinchi toifa va evakuatsiya transport vositalari uchun birinchi toifa haydovchilik guvohnomalari",
+          "pauseAfterMs": 1300,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolning to‘g‘ri javobi — birinchi variant.",
+          "spokenText": "Bu savolning to‘g‘ri javobi — birinchi variant.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_reveal"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "spokenText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "answer_repeat_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class I driver’s license for ordinary motor vehicles and for small towing vehicles",
+          "spokenText": "Class One driver’s license for ordinary motor vehicles and for small towing vehicles",
+          "pauseAfterMs": 700,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Oddiy avtotransport vositalari va kichik tirkama tortuvchi transport vositalari uchun I toifa haydovchilik guvohnomalari",
+          "spokenText": "Oddiy avtotransport vositalari va kichik tirkama tortuvchi transport vositalari uchun birinchi toifa haydovchilik guvohnomalari",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Rasmiy javob kalitiga ko‘ra, birinchi variant to‘g‘ri. U oddiy avtotransport vositalari uchun I toifa guvohnomani kichik tirkama tortuvchi transport vositalari uchun guvohnoma bilan birga beradi. Ikkinchi variant oddiy transport qismida II toifani, uchinchi va to‘rtinchi variantlar esa evakuatsiya transporti turini kiritadi. Rasmiy javobdagi to‘liq kombinatsiyani birga eslang.",
+          "spokenText": "Rasmiy javob kalitiga ko‘ra, birinchi variant to‘g‘ri. U oddiy avtotransport vositalari uchun birinchi toifa guvohnomani kichik tirkama tortuvchi transport vositalari uchun guvohnoma bilan birga beradi. Ikkinchi variant oddiy transport qismida ikkinchi toifani, uchinchi va to‘rtinchi variantlar esa evakuatsiya transporti turini kiritadi. Rasmiy javobdagi to‘liq kombinatsiyani birga eslang.",
+          "pauseAfterMs": 1000,
+          "segmentType": "explanation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Eslab qoling: I toifa oddiy transport va kichik tirkama tortish — birinchi variant.",
+          "spokenText": "Eslab qoling: birinchi toifa oddiy transport va kichik tirkama tortish — birinchi variant.",
+          "pauseAfterMs": 1200,
+          "segmentType": "memory_key"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Endi sakkizinchi savolga o‘tamiz.",
+          "spokenText": "Endi sakkizinchi savolga o‘tamiz.",
+          "pauseAfterMs": 1800,
+          "segmentType": "transition"
+        }
+      ]
+    },
+    {
+      "questionNumber": 8,
+      "reviewStatus": "verified",
+      "selectionCount": 2,
+      "correctOptionIds": [
+        "1",
+        "4"
+      ],
+      "answerSource": {
+        "page": 2,
+        "valueShownInSource": "1, 4"
+      },
+      "translationNotes": [],
+      "segments": [
+        {
+          "language": "uz-UZ",
+          "displayText": "Sakkizinchi savol.",
+          "spokenText": "Sakkizinchi savol.",
+          "pauseAfterMs": 500,
+          "segmentType": "question_number"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ingliz tilida:",
+          "spokenText": "Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Which TWO statements are correct regarding the types of vehicles that can be driven by specific types of driver's license?",
+          "spokenText": "Which TWO statements are correct regarding the types of vehicles that can be driven by specific types of driver's license?",
+          "pauseAfterMs": 750,
+          "segmentType": "question_prompt"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tiliga tarjimasi:",
+          "spokenText": "O‘zbek tiliga tarjimasi:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Muayyan turdagi haydovchilik guvohnomalari bilan boshqarish mumkin bo‘lgan transport vositalari haqidagi quyidagi fikrlardan qaysi IKKITASI to‘g‘ri?",
+          "spokenText": "Muayyan turdagi haydovchilik guvohnomalari bilan boshqarish mumkin bo‘lgan transport vositalari haqidagi quyidagi fikrlardan qaysi IKKITASI to‘g‘ri?",
+          "pauseAfterMs": 850,
+          "segmentType": "question_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolda aynan “TWO”, ya’ni IKKITA to‘g‘ri fikr so‘ralgan. Har bir variantda transport vositasi turi bilan guvohnoma turi juftlangan. Faqat bitta javob bilan to‘xtamang va aynan ikkita variantni tanlang.",
+          "spokenText": "Bu savolda aynan “TWO”, ya’ni IKKITA to‘g‘ri fikr so‘ralgan. Har bir variantda transport vositasi turi bilan guvohnoma turi juftlangan. Faqat bitta javob bilan to‘xtamang va aynan ikkita variantni tanlang.",
+          "pauseAfterMs": 950,
+          "segmentType": "question_focus"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "spokenText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "pauseAfterMs": 700,
+          "segmentType": "options_intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Birinchi variant. Ingliz tilida:",
+          "spokenText": "Birinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "An asphalt distributor may be driven by a driver holding a Class I driver’s license for large motor vehicles.",
+          "spokenText": "An asphalt distributor may be driven by a driver holding a Class One driver’s license for large motor vehicles.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Asfalt sepuvchi transport vositasini yirik avtotransport vositalari uchun I toifa haydovchilik guvohnomasiga ega haydovchi boshqarishi mumkin.",
+          "spokenText": "Asfalt sepuvchi transport vositasini yirik avtotransport vositalari uchun birinchi toifa haydovchilik guvohnomasiga ega haydovchi boshqarishi mumkin.",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ikkinchi variant. Ingliz tilida:",
+          "spokenText": "Ikkinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A dump truck may be driven by a driver holding a Class I driver’s license for ordinary motor vehicles.",
+          "spokenText": "A dump truck may be driven by a driver holding a Class One driver’s license for ordinary motor vehicles.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ag‘darma yuk mashinasini oddiy avtotransport vositalari uchun I toifa haydovchilik guvohnomasiga ega haydovchi boshqarishi mumkin.",
+          "spokenText": "Ag‘darma yuk mashinasini oddiy avtotransport vositalari uchun birinchi toifa haydovchilik guvohnomasiga ega haydovchi boshqarishi mumkin.",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Uchinchi variant. Ingliz tilida:",
+          "spokenText": "Uchinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A 250 cc two-wheeled vehicle may be driven by a person holding a Class II driver’s license for ordinary motor vehicles.",
+          "spokenText": "A two hundred and fifty C C two-wheeled vehicle may be driven by a person holding a Class Two driver’s license for ordinary motor vehicles.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Dvigatel hajmi 250 cc bo‘lgan ikki g‘ildirakli transport vositasini oddiy avtotransport vositalari uchun II toifa haydovchilik guvohnomasiga ega shaxs boshqarishi mumkin.",
+          "spokenText": "Dvigatel hajmi ikki yuz ellik kub santimetr bo‘lgan ikki g‘ildirakli transport vositasini oddiy avtotransport vositalari uchun ikkinchi toifa haydovchilik guvohnomasiga ega shaxs boshqarishi mumkin.",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘rtinchi variant. Ingliz tilida:",
+          "spokenText": "To‘rtinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A motorcycle may be driven by a person holding a Class II driver’s license for small motor vehicles.",
+          "spokenText": "A motorcycle may be driven by a person holding a Class Two driver’s license for small motor vehicles.",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Motorli velosipedni (mopedni) kichik motorli transport vositalari uchun II toifa haydovchilik guvohnomasiga ega shaxs boshqarishi mumkin.",
+          "spokenText": "Motorli velosipedni (mopedni) kichik motorli transport vositalari uchun ikkinchi toifa haydovchilik guvohnomasiga ega shaxs boshqarishi mumkin.",
+          "pauseAfterMs": 1300,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolda ikkita to‘g‘ri javob bor: birinchi va to‘rtinchi variantlar.",
+          "spokenText": "Bu savolda ikkita to‘g‘ri javob bor: birinchi va to‘rtinchi variantlar.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_reveal"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Avval birinchi variantni takrorlaymiz. Ingliz tilida:",
+          "spokenText": "Avval birinchi variantni takrorlaymiz. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "answer_repeat_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "An asphalt distributor may be driven by a driver holding a Class I driver’s license for large motor vehicles.",
+          "spokenText": "An asphalt distributor may be driven by a driver holding a Class One driver’s license for large motor vehicles.",
+          "pauseAfterMs": 700,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Asfalt sepuvchi transport vositasini yirik avtotransport vositalari uchun I toifa haydovchilik guvohnomasiga ega haydovchi boshqarishi mumkin.",
+          "spokenText": "Asfalt sepuvchi transport vositasini yirik avtotransport vositalari uchun birinchi toifa haydovchilik guvohnomasiga ega haydovchi boshqarishi mumkin.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Endi to‘rtinchi variantni takrorlaymiz. Ingliz tilida:",
+          "spokenText": "Endi to‘rtinchi variantni takrorlaymiz. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "answer_repeat_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "A motorcycle may be driven by a person holding a Class II driver’s license for small motor vehicles.",
+          "spokenText": "A motorcycle may be driven by a person holding a Class Two driver’s license for small motor vehicles.",
+          "pauseAfterMs": 700,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Motorli velosipedni (mopedni) kichik motorli transport vositalari uchun II toifa haydovchilik guvohnomasiga ega shaxs boshqarishi mumkin.",
+          "spokenText": "Motorli velosipedni (mopedni) kichik motorli transport vositalari uchun ikkinchi toifa haydovchilik guvohnomasiga ega shaxs boshqarishi mumkin.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Rasmiy javob kalitiga ko‘ra, birinchi va to‘rtinchi variantlar to‘g‘ri. Birinchi variant asfalt sepuvchi transport vositasini yirik avtotransport vositalari uchun I toifa guvohnoma bilan bog‘laydi. To‘rtinchi variant motorli velosipedni, ya’ni mopedni, kichik motorli transport vositalari uchun II toifa guvohnoma bilan bog‘laydi. Ikkinchi va uchinchi variantlar rasmiy javoblar qatoriga kirmaydi. Bu savolda ikkala to‘g‘ri juftlikni ham belgilash zarur.",
+          "spokenText": "Rasmiy javob kalitiga ko‘ra, birinchi va to‘rtinchi variantlar to‘g‘ri. Birinchi variant asfalt sepuvchi transport vositasini yirik avtotransport vositalari uchun birinchi toifa guvohnoma bilan bog‘laydi. To‘rtinchi variant motorli velosipedni, ya’ni mopedni, kichik motorli transport vositalari uchun ikkinchi toifa guvohnoma bilan bog‘laydi. Ikkinchi va uchinchi variantlar rasmiy javoblar qatoriga kirmaydi. Bu savolda ikkala to‘g‘ri juftlikni ham belgilash zarur.",
+          "pauseAfterMs": 1000,
+          "segmentType": "explanation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Eslab qoling: asfalt sepuvchi — birinchi; moped — to‘rtinchi variant.",
+          "spokenText": "Eslab qoling: asfalt sepuvchi — birinchi; moped — to‘rtinchi variant.",
+          "pauseAfterMs": 1200,
+          "segmentType": "memory_key"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Endi to‘qqizinchi savolga o‘tamiz.",
+          "spokenText": "Endi to‘qqizinchi savolga o‘tamiz.",
+          "pauseAfterMs": 1800,
+          "segmentType": "transition"
+        }
+      ]
+    },
+    {
+      "questionNumber": 9,
+      "reviewStatus": "verified",
+      "selectionCount": 1,
+      "correctOptionIds": [
+        "3"
+      ],
+      "answerSource": {
+        "page": 3,
+        "valueShownInSource": "3"
+      },
+      "translationNotes": [],
+      "segments": [
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘qqizinchi savol.",
+          "spokenText": "To‘qqizinchi savol.",
+          "pauseAfterMs": 500,
+          "segmentType": "question_number"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ingliz tilida:",
+          "spokenText": "Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "One intends to drive a 12-seater passenger vehicle. Which of the following driver’s license types must one obtain to do so?",
+          "spokenText": "One intends to drive a twelve-seater passenger vehicle. Which of the following driver’s license types must one obtain to do so?",
+          "pauseAfterMs": 750,
+          "segmentType": "question_prompt"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tiliga tarjimasi:",
+          "spokenText": "O‘zbek tiliga tarjimasi:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "12 o‘rinli yo‘lovchi transport vositasini boshqarish uchun quyidagi haydovchilik guvohnomasi turlaridan qaysi birini olish kerak?",
+          "spokenText": "o‘n ikki o‘rinli yo‘lovchi transport vositasini boshqarish uchun quyidagi haydovchilik guvohnomasi turlaridan qaysi birini olish kerak?",
+          "pauseAfterMs": 850,
+          "segmentType": "question_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savol 12 o‘rinli yo‘lovchi transport vositasini boshqarish uchun qaysi guvohnoma turi kerakligini so‘raydi. Variantlarda oddiy transport vositasi, yirik tirkama tortuvchi transport vositasi va evakuatsiya transport vositasi toifalari aralashtirilgan. Transport turi bilan guvohnoma turini aniq moslang.",
+          "spokenText": "Bu savol o‘n ikki o‘rinli yo‘lovchi transport vositasini boshqarish uchun qaysi guvohnoma turi kerakligini so‘raydi. Variantlarda oddiy transport vositasi, yirik tirkama tortuvchi transport vositasi va evakuatsiya transport vositasi toifalari aralashtirilgan. Transport turi bilan guvohnoma turini aniq moslang.",
+          "pauseAfterMs": 950,
+          "segmentType": "question_focus"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "spokenText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "pauseAfterMs": 700,
+          "segmentType": "options_intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Birinchi variant. Ingliz tilida:",
+          "spokenText": "Birinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class I driver’s license for large towing vehicles",
+          "spokenText": "Class One driver’s license for large towing vehicles",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Yirik tirkama tortuvchi transport vositalari uchun I toifa haydovchilik guvohnomasi",
+          "spokenText": "Yirik tirkama tortuvchi transport vositalari uchun birinchi toifa haydovchilik guvohnomasi",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ikkinchi variant. Ingliz tilida:",
+          "spokenText": "Ikkinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class I driver’s license for recovery vehicles",
+          "spokenText": "Class One driver’s license for recovery vehicles",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Evakuatsiya transport vositalari uchun I toifa haydovchilik guvohnomasi",
+          "spokenText": "Evakuatsiya transport vositalari uchun birinchi toifa haydovchilik guvohnomasi",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Uchinchi variant. Ingliz tilida:",
+          "spokenText": "Uchinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class I driver’s license for ordinary motor vehicles",
+          "spokenText": "Class One driver’s license for ordinary motor vehicles",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Oddiy avtotransport vositalari uchun I toifa haydovchilik guvohnomasi",
+          "spokenText": "Oddiy avtotransport vositalari uchun birinchi toifa haydovchilik guvohnomasi",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘rtinchi variant. Ingliz tilida:",
+          "spokenText": "To‘rtinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class II driver’s license for ordinary motor vehicles",
+          "spokenText": "Class Two driver’s license for ordinary motor vehicles",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Oddiy avtotransport vositalari uchun II toifa haydovchilik guvohnomasi",
+          "spokenText": "Oddiy avtotransport vositalari uchun ikkinchi toifa haydovchilik guvohnomasi",
+          "pauseAfterMs": 1300,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolning to‘g‘ri javobi — uchinchi variant.",
+          "spokenText": "Bu savolning to‘g‘ri javobi — uchinchi variant.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_reveal"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "spokenText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "answer_repeat_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Class I driver’s license for ordinary motor vehicles",
+          "spokenText": "Class One driver’s license for ordinary motor vehicles",
+          "pauseAfterMs": 700,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Oddiy avtotransport vositalari uchun I toifa haydovchilik guvohnomasi",
+          "spokenText": "Oddiy avtotransport vositalari uchun birinchi toifa haydovchilik guvohnomasi",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Rasmiy javob kalitiga ko‘ra, uchinchi variant to‘g‘ri. Unda oddiy avtotransport vositalari uchun I toifa haydovchilik guvohnomasi ko‘rsatilgan. Birinchi va ikkinchi variantlar tirkama tortuvchi hamda evakuatsiya transportiga oid, to‘rtinchi variant esa II toifani ko‘rsatadi. 12 o‘rinli yo‘lovchi transporti uchun uchinchi variantdagi nomni to‘liq eslang.",
+          "spokenText": "Rasmiy javob kalitiga ko‘ra, uchinchi variant to‘g‘ri. Unda oddiy avtotransport vositalari uchun birinchi toifa haydovchilik guvohnomasi ko‘rsatilgan. Birinchi va ikkinchi variantlar tirkama tortuvchi hamda evakuatsiya transportiga oid, to‘rtinchi variant esa ikkinchi toifani ko‘rsatadi. o‘n ikki o‘rinli yo‘lovchi transporti uchun uchinchi variantdagi nomni to‘liq eslang.",
+          "pauseAfterMs": 1000,
+          "segmentType": "explanation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Eslab qoling: 12 o‘rinli yo‘lovchi transporti — uchinchi variant, I toifa oddiy transport.",
+          "spokenText": "Eslab qoling: o‘n ikki o‘rinli yo‘lovchi transporti — uchinchi variant, birinchi toifa oddiy transport.",
+          "pauseAfterMs": 1200,
+          "segmentType": "memory_key"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Endi o‘ninchi savolga o‘tamiz.",
+          "spokenText": "Endi o‘ninchi savolga o‘tamiz.",
+          "pauseAfterMs": 1800,
+          "segmentType": "transition"
+        }
+      ]
+    },
+    {
+      "questionNumber": 10,
+      "reviewStatus": "verified",
+      "selectionCount": 1,
+      "correctOptionIds": [
+        "4"
+      ],
+      "answerSource": {
+        "page": 3,
+        "valueShownInSource": "4"
+      },
+      "translationNotes": [],
+      "segments": [
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘ninchi savol.",
+          "spokenText": "O‘ninchi savol.",
+          "pauseAfterMs": 500,
+          "segmentType": "question_number"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ingliz tilida:",
+          "spokenText": "Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Which of the following people can obtain a Class II driver's license for ordinary motor vehicles?",
+          "spokenText": "Which of the following people can obtain a Class Two driver's license for ordinary motor vehicles?",
+          "pauseAfterMs": 750,
+          "segmentType": "question_prompt"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tiliga tarjimasi:",
+          "spokenText": "O‘zbek tiliga tarjimasi:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Quyidagi shaxslardan qaysi biri oddiy avtotransport vositalari uchun II toifa haydovchilik guvohnomasini olishi mumkin?",
+          "spokenText": "Quyidagi shaxslardan qaysi biri oddiy avtotransport vositalari uchun ikkinchi toifa haydovchilik guvohnomasini olishi mumkin?",
+          "pauseAfterMs": 850,
+          "segmentType": "question_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savol oddiy avtotransport vositalari uchun II toifa haydovchilik guvohnomasini kim olishi mumkinligini so‘raydi. Variantlarda ko‘rish, ranglarni farqlash, yosh va eshitish holatlari berilgan. Javobni umumiy taxmin bilan emas, rasmiy javob kalitiga tayangan holda tanlang.",
+          "spokenText": "Bu savol oddiy avtotransport vositalari uchun ikkinchi toifa haydovchilik guvohnomasini kim olishi mumkinligini so‘raydi. Variantlarda ko‘rish, ranglarni farqlash, yosh va eshitish holatlari berilgan. Javobni umumiy taxmin bilan emas, rasmiy javob kalitiga tayangan holda tanlang.",
+          "pauseAfterMs": 950,
+          "segmentType": "question_focus"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "spokenText": "Keling, javob variantlarini birma-bir ko‘rib chiqamiz.",
+          "pauseAfterMs": 700,
+          "segmentType": "options_intro"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Birinchi variant. Ingliz tilida:",
+          "spokenText": "Birinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Those who are blind in one eye but possess visual acuity of 0.5 in the other eye",
+          "spokenText": "Those who are blind in one eye but possess visual acuity of zero point five in the other eye",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bir ko‘zi ko‘rmaydigan, ammo ikkinchi ko‘zining ko‘rish o‘tkirligi 0.5 bo‘lgan shaxslar",
+          "spokenText": "Bir ko‘zi ko‘rmaydigan, ammo ikkinchi ko‘zining ko‘rish o‘tkirligi nol butun o‘ndan besh bo‘lgan shaxslar",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Ikkinchi variant. Ingliz tilida:",
+          "spokenText": "Ikkinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Those who cannot differentiate red, green, and yellow colors (color blind)",
+          "spokenText": "Those who cannot differentiate red, green, and yellow colors (color blind)",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Qizil, yashil va sariq ranglarni farqlay olmaydigan shaxslar (rang ajrata olmaydiganlar)",
+          "spokenText": "Qizil, yashil va sariq ranglarni farqlay olmaydigan shaxslar (rang ajrata olmaydiganlar)",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Uchinchi variant. Ingliz tilida:",
+          "spokenText": "Uchinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Those who are 17 years old",
+          "spokenText": "Those who are seventeen years old",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "17 yoshga to‘lgan shaxslar",
+          "spokenText": "o‘n yetti yoshga to‘lgan shaxslar",
+          "pauseAfterMs": 850,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘rtinchi variant. Ingliz tilida:",
+          "spokenText": "To‘rtinchi variant. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "option_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Those who are deaf",
+          "spokenText": "Those who are deaf",
+          "pauseAfterMs": 700,
+          "segmentType": "option_text"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Kar shaxslar",
+          "spokenText": "Kar shaxslar",
+          "pauseAfterMs": 1300,
+          "segmentType": "option_translation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Bu savolning to‘g‘ri javobi — to‘rtinchi variant.",
+          "spokenText": "Bu savolning to‘g‘ri javobi — to‘rtinchi variant.",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_reveal"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "spokenText": "To‘g‘ri variantni yana bir marta takrorlaymiz. Ingliz tilida:",
+          "pauseAfterMs": 500,
+          "segmentType": "answer_repeat_cue"
+        },
+        {
+          "language": "en-US",
+          "displayText": "Those who are deaf",
+          "spokenText": "Those who are deaf",
+          "pauseAfterMs": 700,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "O‘zbek tilida:",
+          "spokenText": "O‘zbek tilida:",
+          "pauseAfterMs": 450,
+          "segmentType": "language_cue"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Kar shaxslar",
+          "spokenText": "Kar shaxslar",
+          "pauseAfterMs": 900,
+          "segmentType": "answer_repeat"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Rasmiy javob kalitiga ko‘ra, to‘rtinchi variant to‘g‘ri: kar shaxslar. Birinchi variantda bir ko‘z va 0.5 ko‘rish o‘tkirligi, ikkinchi variantda ranglarni farqlay olmaslik, uchinchi variantda 17 yosh berilgan. Bu tafsilotlarga qo‘shimcha qoida qo‘shmasdan, rasmiy javobni tanlang. Imtihonda “kim olishi mumkin?” degan savolga to‘rtinchi variantni eslang.",
+          "spokenText": "Rasmiy javob kalitiga ko‘ra, to‘rtinchi variant to‘g‘ri: kar shaxslar. Birinchi variantda bir ko‘z va nol butun o‘ndan besh ko‘rish o‘tkirligi, ikkinchi variantda ranglarni farqlay olmaslik, uchinchi variantda o‘n yetti yosh berilgan. Bu tafsilotlarga qo‘shimcha qoida qo‘shmasdan, rasmiy javobni tanlang. Imtihonda “kim olishi mumkin?” degan savolga to‘rtinchi variantni eslang.",
+          "pauseAfterMs": 1000,
+          "segmentType": "explanation"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Eslab qoling: II toifa oddiy transport guvohnomasini kar shaxs olishi mumkin — to‘rtinchi variant.",
+          "spokenText": "Eslab qoling: ikkinchi toifa oddiy transport guvohnomasini kar shaxs olishi mumkin — to‘rtinchi variant.",
+          "pauseAfterMs": 1200,
+          "segmentType": "memory_key"
+        },
+        {
+          "language": "uz-UZ",
+          "displayText": "Dastlabki o‘nta savol yakunlandi. Javoblarni shunchaki yodlashga emas, ularning asosiy ma’nosini tushunib eslab qolishga harakat qiling.",
+          "spokenText": "Dastlabki o‘nta savol yakunlandi. Javoblarni shunchaki yodlashga emas, ularning asosiy ma’nosini tushunib eslab qolishga harakat qiling.",
+          "pauseAfterMs": 1500,
+          "segmentType": "conclusion"
+        }
+      ]
+    }
+  ]
+}
